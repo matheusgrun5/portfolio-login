@@ -1,0 +1,139 @@
+/* Reset básico */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+/* Fundo da página */
+body {
+  background-color: #0f172a;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+/* Caixa central do login */
+.container {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  padding: 20px;
+}
+
+.login-box {
+  background-color: #1e293b;
+  border: 1px solid #334155;
+  border-radius: 12px;
+  padding: 40px;
+  width: 100%;
+  max-width: 420px;
+}
+
+/* Título e subtítulo */
+.titulo {
+  color: #38bdf8;
+  font-size: 26px;
+  font-weight: 700;
+  margin-bottom: 6px;
+}
+
+.subtitulo {
+  color: #94a3b8;
+  font-size: 14px;
+  margin-bottom: 32px;
+}
+
+/* Campos do formulário */
+.campo {
+  margin-bottom: 20px;
+}
+
+.campo label {
+  display: block;
+  color: #cbd5e1;
+  font-size: 13px;
+  margin-bottom: 6px;
+}
+
+.campo input {
+  width: 100%;
+  padding: 12px 14px;
+  background-color: #0f172a;
+  border: 1px solid #334155;
+  border-radius: 8px;
+  color: #f1f5f9;
+  font-size: 14px;
+  outline: none;
+  transition: border 0.2s;
+}
+
+/* Acessibilidade - foco visível */
+button:focus {
+  outline: 2px solid #38bdf8;
+  outline-offset: 3px;
+}
+
+input:focus {
+  outline: none;
+  border-color: #38bdf8;
+}
+
+/* Wrapper da senha */
+.senha-wrapper {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.senha-wrapper input {
+  width: 100%;
+  padding-right: 44px;
+}
+
+.senha-wrapper button {
+  position: absolute;
+  right: 10px;
+  width: auto;
+  padding: 4px 8px;
+  background: transparent;
+  color: #94a3b8;
+  font-size: 16px;
+  border: none;
+  cursor: pointer;
+  margin-top: 0;
+}
+
+.senha-wrapper button:hover {
+  background: transparent;
+  color: #f1f5f9;
+}
+
+/* Botão principal */
+button {
+  width: 100%;
+  padding: 12px;
+  background-color: #38bdf8;
+  color: #0f172a;
+  font-size: 15px;
+  font-weight: 700;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.2s;
+  margin-top: 8px;
+}
+
+button:hover {
+  background-color: #7dd3fc;
+}
+
+/* Rodapé */
+.rodape {
+  color: #475569;
+  font-size: 12px;
+  text-align: center;
+  margin-top: 28px;
+}
