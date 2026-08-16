@@ -51,4 +51,4 @@ Infraestrutura e boas práticas como ITIL. Esse projeto é um
 dos primeiros passos dessa jornada.
 
 Matheus — Estudante de Gestão em TI  
-[LinkedIn](www.linkedin.com/in/matheus-rafael-grun) | [GitHub](https://github.com/matheusgrun5)
+[LinkedIn](https://www.linkedin.com/in/matheus-rafael-grun) | [GitHub](https://github.com/matheusgrun5)
